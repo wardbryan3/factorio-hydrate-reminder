@@ -1,0 +1,9 @@
+{
+  "name": "hydrate-reminder",
+  "version": "1.0.0",
+  "title": "Hydrate Reminder",
+  "author": "x665",
+  "description": "Reminds you to drink water at regular intervals",
+  "factorio_version": "2.0",
+  "dependencies": ["base"]
+}
